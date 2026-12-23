@@ -1281,7 +1281,7 @@
       "Manufacturer": "EINSCHLAG",
       "Name": "Einhorn",
       "Code": "ESG E3",
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859753942",
       "Class": "Tank",
       "Usage": [
         "Medium Attack",
@@ -1293,8 +1293,8 @@
       "Location": [
         "Land"
       ],
-      "Status": null,
-      "Current Version": "P2",
+      "Status": "Complete",
+      "Current Version": "V3",
       "Weight": null,
       "Cost": null,
       "Crew Capacity": "1-4",
@@ -1304,7 +1304,7 @@
       "Trailer Support": "false",
       "Base Support": "false",
       "Comment": null,
-      "Last Updated": "05.10.2026"
+      "Last Updated": "20.12.2026"
     },
     {
       "Manufacturer": "EINSCHLAG",
@@ -1687,7 +1687,7 @@
       "Manufacturer": "EINSCHLAG",
       "Name": "Gepard",
       "Code": "ESG G5",
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858192421",
       "Class": "Car",
       "Usage": [
         "Racing",
@@ -1696,18 +1696,44 @@
       "Location": [
         "Land"
       ],
-      "Status": null,
-      "Current Version": "V1",
+      "Status": "Complete",
+      "Current Version": "V2",
       "Weight": null,
       "Cost": null,
       "Crew Capacity": "1",
       "Passenger Capacity": "3",
       "Old Names": "Cabrio",
       "Video": null,
-      "Trailer Support": null,
-      "Base Support": null,
+      "Trailer Support": "true",
+      "Base Support": "false",
       "Comment": null,
-      "Last Updated": "12.08.2026"
+      "Last Updated": "18.12.2026"
+    },
+    {
+      "Manufacturer": "EINSCHLAG",
+      "Name": "Gepard Hydrogen",
+      "Code": "ESG G5-H",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858192581",
+      "Class": "Car",
+      "Usage": [
+        "Racing",
+        "Personal Transport"
+      ],
+      "Location": [
+        "Land"
+      ],
+      "Status": "Complete",
+      "Current Version": "V2",
+      "Weight": null,
+      "Cost": null,
+      "Crew Capacity": "1",
+      "Passenger Capacity": "3",
+      "Old Names": "Gepard H2",
+      "Video": null,
+      "Trailer Support": "true",
+      "Base Support": "false",
+      "Comment": null,
+      "Last Updated": "18.12.2026"
     },
     {
       "Manufacturer": "EINSCHLAG",
@@ -2344,7 +2370,7 @@
       "Manufacturer": "EINSCHLAG",
       "Name": "Iris",
       "Code": "ESG MSL-I1",
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858330146",
       "Class": "Missile",
       "Usage": [
         "Medium Range Attack",
@@ -2357,17 +2383,17 @@
         "Air"
       ],
       "Status": "Complete",
-      "Current Version": null,
+      "Current Version": "V3",
       "Weight": null,
       "Cost": null,
       "Crew Capacity": "-",
       "Passenger Capacity": "-",
       "Old Names": "Cruise Missile",
-      "Video": null,
-      "Trailer Support": null,
-      "Base Support": null,
+      "Video": "https://youtu.be/_uPuobVHzu4",
+      "Trailer Support": "false",
+      "Base Support": "false",
       "Comment": null,
-      "Last Updated": "27.02.2026"
+      "Last Updated": "18.12.2026"
     },
     {
       "Manufacturer": "EINSCHLAG",
@@ -2995,7 +3021,7 @@
       "Manufacturer": "EINSCHLAG",
       "Name": "Morpho",
       "Code": "ESG M6",
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858216147",
       "Class": "VTOL",
       "Usage": [
         "Recreation",
@@ -3009,9 +3035,9 @@
         "Land"
       ],
       "Status": "Complete",
-      "Current Version": "V4",
-      "Weight": null,
-      "Cost": null,
+      "Current Version": "V6",
+      "Weight": "1020",
+      "Cost": "25552",
       "Crew Capacity": "2",
       "Passenger Capacity": "0",
       "Old Names": "HB Personal VTOL",
@@ -3019,7 +3045,7 @@
       "Trailer Support": "false",
       "Base Support": "false",
       "Comment": null,
-      "Last Updated": "18.04.2026"
+      "Last Updated": "18.12.2026"
     },
     {
       "Manufacturer": "NONE",
@@ -4023,7 +4049,7 @@
       "Manufacturer": "EINSCHLAG",
       "Name": "Rennmaus",
       "Code": "ESG R2",
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858244651",
       "Class": "Car",
       "Usage": [
         "Racing",
@@ -4034,7 +4060,7 @@
         "Land"
       ],
       "Status": "Complete",
-      "Current Version": "V8",
+      "Current Version": "V9",
       "Weight": "1579",
       "Cost": "22501",
       "Crew Capacity": "1",
@@ -4044,13 +4070,13 @@
       "Trailer Support": "true",
       "Base Support": "false",
       "Comment": null,
-      "Last Updated": "18.04.2026"
+      "Last Updated": "18.12.2026"
     },
     {
       "Manufacturer": "EINSCHLAG",
       "Name": "Rennmaus Flat Track",
       "Code": "ESG R2-FT",
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858245803",
       "Class": "Car",
       "Usage": [
         "Racing",
@@ -4061,7 +4087,7 @@
         "Land"
       ],
       "Status": "Complete",
-      "Current Version": "V6",
+      "Current Version": "V7",
       "Weight": "1489",
       "Cost": "22035",
       "Crew Capacity": "1",
@@ -4071,7 +4097,7 @@
       "Trailer Support": "true",
       "Base Support": "false",
       "Comment": null,
-      "Last Updated": "17.04.2025"
+      "Last Updated": "18.12.2026"
     },
     {
       "Manufacturer": "NONE",
@@ -4102,7 +4128,7 @@
       "Manufacturer": "NONE",
       "Name": "Rettboot",
       "Code": null,
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858251447",
       "Class": "Boat",
       "Usage": [
         "SAR",
@@ -4112,8 +4138,8 @@
       "Location": [
         "Sea"
       ],
-      "Status": "Complete",
-      "Current Version": "V3",
+      "Status": "Discontinued",
+      "Current Version": "V4",
       "Weight": null,
       "Cost": null,
       "Crew Capacity": "1",
@@ -4123,32 +4149,34 @@
       "Trailer Support": "false",
       "Base Support": "false",
       "Comment": null,
-      "Last Updated": "15.03.2026"
+      "Last Updated": "18.12.2026"
     },
     {
       "Manufacturer": "NONE",
       "Name": "Rettschrauber",
       "Code": null,
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858266845",
       "Class": "Helicopter",
       "Usage": [
-        "SAR"
+        "SAR",
+        "Short Range Transport",
+        "Medium Range Transport"
       ],
       "Location": [
-        ""
+        "Helicopter"
       ],
-      "Status": null,
-      "Current Version": "V2",
+      "Status": "Complete",
+      "Current Version": "V3",
       "Weight": null,
       "Cost": null,
-      "Crew Capacity": null,
-      "Passenger Capacity": null,
+      "Crew Capacity": "1",
+      "Passenger Capacity": "6 + 1",
       "Old Names": null,
       "Video": null,
-      "Trailer Support": null,
-      "Base Support": null,
+      "Trailer Support": "false",
+      "Base Support": "false",
       "Comment": null,
-      "Last Updated": "06.01.2026"
+      "Last Updated": "18.12.2026"
     },
     {
       "Manufacturer": "EINSCHLAG",
@@ -5407,7 +5435,7 @@
       "Manufacturer": "EINSCHLAG",
       "Name": "Wahoo",
       "Code": "ESG W2",
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858349468",
       "Class": "Ship",
       "Usage": [
         "Recreation",
@@ -5418,7 +5446,7 @@
         "Sea"
       ],
       "Status": "Complete",
-      "Current Version": "V2",
+      "Current Version": "V3",
       "Weight": null,
       "Cost": null,
       "Crew Capacity": "1",
@@ -5428,7 +5456,7 @@
       "Trailer Support": "false",
       "Base Support": "false",
       "Comment": null,
-      "Last Updated": "17.12.2026"
+      "Last Updated": "23.12.2026"
     },
     {
       "Manufacturer": "NONE",
@@ -5459,7 +5487,7 @@
       "Manufacturer": "Homebrew",
       "Name": "Windmill",
       "Code": "HB W1",
-      "Workshop Link": "",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858374877",
       "Class": "Train",
       "Usage": [
         "Medium Range Transport",
@@ -5469,7 +5497,7 @@
         "Land"
       ],
       "Status": "Complete",
-      "Current Version": "P2",
+      "Current Version": "V5",
       "Weight": null,
       "Cost": null,
       "Crew Capacity": "1-2",
@@ -5479,7 +5507,32 @@
       "Trailer Support": "false",
       "Base Support": "false",
       "Comment": null,
-      "Last Updated": "26.10.2025"
+      "Last Updated": "18.12.2026"
+    },
+    {
+      "Manufacturer": "Homebrew",
+      "Name": "Windmill Passenger Car",
+      "Code": "HB W1-PC",
+      "Workshop Link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858375101",
+      "Class": "Train Carriage",
+      "Usage": [
+        "Transport"
+      ],
+      "Location": [
+        "Land"
+      ],
+      "Status": "Complete",
+      "Current Version": null,
+      "Weight": null,
+      "Cost": null,
+      "Crew Capacity": "0",
+      "Passenger Capacity": "18 + 1",
+      "Old Names": null,
+      "Video": null,
+      "Trailer Support": "false",
+      "Base Support": "false",
+      "Comment": null,
+      "Last Updated": "18.12.2026"
     },
     {
       "Manufacturer": "EINSCHLAG",

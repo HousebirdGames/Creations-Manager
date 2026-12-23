@@ -1,5 +1,5 @@
 export default {
-  "version": "1.0.1.7",
+  "version": "1.0.1.8-s",
   "pageTitle": "Creations Manager",
   "cookieIdentifier": "creations_manager",
   "foundationYear": 2024,
