@@ -1,5 +1,5 @@
 self.config = {
-  "version": "1.0.1.6",
+  "version": "1.0.1.7",
   "pageTitle": "Creations Manager",
   "cookieIdentifier": "creations_manager",
   "foundationYear": 2024,
